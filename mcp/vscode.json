@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "proxyperk": {
+      "type": "http",
+      "url": "https://mcp.proxyperk.com/",
+      "headers": {
+        "API-KEY": "psk1-..."
+      }
+    }
+  }
+}
